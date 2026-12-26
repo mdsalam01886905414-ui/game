@@ -1,0 +1,6 @@
+{
+  "name": "HD Pixel Farm",
+  "description": "A cozy 2D top-down pixel art farming and worker management simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

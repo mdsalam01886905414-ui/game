@@ -1,0 +1,1469 @@
+{
+  "count": 244,
+  "assets": [
+    {
+      "file": "sprites/animals/bunny.png",
+      "category": "animals",
+      "width": 52,
+      "height": 86
+    },
+    {
+      "file": "sprites/animals/chick_1.png",
+      "category": "animals",
+      "width": 59,
+      "height": 68
+    },
+    {
+      "file": "sprites/animals/chick_2.png",
+      "category": "animals",
+      "width": 58,
+      "height": 69
+    },
+    {
+      "file": "sprites/animals/cow.png",
+      "category": "animals",
+      "width": 128,
+      "height": 93
+    },
+    {
+      "file": "sprites/animals/cow_calf.png",
+      "category": "animals",
+      "width": 104,
+      "height": 82
+    },
+    {
+      "file": "sprites/animals/cow_rest.png",
+      "category": "animals",
+      "width": 158,
+      "height": 98
+    },
+    {
+      "file": "sprites/animals/cow_walk.png",
+      "category": "animals",
+      "width": 165,
+      "height": 115
+    },
+    {
+      "file": "sprites/animals/duck.png",
+      "category": "animals",
+      "width": 54,
+      "height": 84
+    },
+    {
+      "file": "sprites/animals/hen.png",
+      "category": "animals",
+      "width": 59,
+      "height": 86
+    },
+    {
+      "file": "sprites/animals/horse.png",
+      "category": "animals",
+      "width": 140,
+      "height": 104
+    },
+    {
+      "file": "sprites/animals/pig.png",
+      "category": "animals",
+      "width": 110,
+      "height": 81
+    },
+    {
+      "file": "sprites/animals/rooster.png",
+      "category": "animals",
+      "width": 120,
+      "height": 107
+    },
+    {
+      "file": "sprites/animals/sheep.png",
+      "category": "animals",
+      "width": 112,
+      "height": 90
+    },
+    {
+      "file": "sprites/buildings/barn.png",
+      "category": "buildings",
+      "width": 280,
+      "height": 215
+    },
+    {
+      "file": "sprites/buildings/chicken_coop.png",
+      "category": "buildings",
+      "width": 327,
+      "height": 236
+    },
+    {
+      "file": "sprites/buildings/cow_barn.png",
+      "category": "buildings",
+      "width": 345,
+      "height": 253
+    },
+    {
+      "file": "sprites/buildings/farmhouse.png",
+      "category": "buildings",
+      "width": 320,
+      "height": 250
+    },
+    {
+      "file": "sprites/buildings/greenhouse.png",
+      "category": "buildings",
+      "width": 164,
+      "height": 167
+    },
+    {
+      "file": "sprites/buildings/hay_shed.png",
+      "category": "buildings",
+      "width": 213,
+      "height": 190
+    },
+    {
+      "file": "sprites/buildings/market_stall.png",
+      "category": "buildings",
+      "width": 227,
+      "height": 205
+    },
+    {
+      "file": "sprites/buildings/shed_wood.png",
+      "category": "buildings",
+      "width": 186,
+      "height": 157
+    },
+    {
+      "file": "sprites/buildings/silo.png",
+      "category": "buildings",
+      "width": 100,
+      "height": 157
+    },
+    {
+      "file": "sprites/buildings/water_tower.png",
+      "category": "buildings",
+      "width": 117,
+      "height": 183
+    },
+    {
+      "file": "sprites/buildings/well.png",
+      "category": "buildings",
+      "width": 156,
+      "height": 180
+    },
+    {
+      "file": "sprites/buildings/windmill.png",
+      "category": "buildings",
+      "width": 96,
+      "height": 177
+    },
+    {
+      "file": "sprites/characters/player_back.png",
+      "category": "characters",
+      "width": 61,
+      "height": 92
+    },
+    {
+      "file": "sprites/characters/player_harvest.png",
+      "category": "characters",
+      "width": 82,
+      "height": 125
+    },
+    {
+      "file": "sprites/characters/player_hoe_1.png",
+      "category": "characters",
+      "width": 99,
+      "height": 118
+    },
+    {
+      "file": "sprites/characters/player_hoe_2.png",
+      "category": "characters",
+      "width": 98,
+      "height": 119
+    },
+    {
+      "file": "sprites/characters/player_idle_front.png",
+      "category": "characters",
+      "width": 82,
+      "height": 123
+    },
+    {
+      "file": "sprites/characters/player_walk_front_1.png",
+      "category": "characters",
+      "width": 81,
+      "height": 123
+    },
+    {
+      "file": "sprites/characters/player_walk_front_2.png",
+      "category": "characters",
+      "width": 82,
+      "height": 123
+    },
+    {
+      "file": "sprites/characters/player_walk_right_1.png",
+      "category": "characters",
+      "width": 80,
+      "height": 123
+    },
+    {
+      "file": "sprites/characters/player_walk_right_2.png",
+      "category": "characters",
+      "width": 79,
+      "height": 123
+    },
+    {
+      "file": "sprites/characters/player_walk_right_3.png",
+      "category": "characters",
+      "width": 77,
+      "height": 123
+    },
+    {
+      "file": "sprites/characters/player_water_1.png",
+      "category": "characters",
+      "width": 91,
+      "height": 121
+    },
+    {
+      "file": "sprites/characters/player_water_2.png",
+      "category": "characters",
+      "width": 99,
+      "height": 119
+    },
+    {
+      "file": "sprites/crop_stages/bell_red_growing.png",
+      "category": "crop_stages",
+      "width": 128,
+      "height": 119
+    },
+    {
+      "file": "sprites/crop_stages/bell_red_mature.png",
+      "category": "crop_stages",
+      "width": 106,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/bell_yellow_growing.png",
+      "category": "crop_stages",
+      "width": 122,
+      "height": 123
+    },
+    {
+      "file": "sprites/crop_stages/bell_yellow_mature.png",
+      "category": "crop_stages",
+      "width": 105,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/broccoli_growing.png",
+      "category": "crop_stages",
+      "width": 128,
+      "height": 111
+    },
+    {
+      "file": "sprites/crop_stages/broccoli_mature.png",
+      "category": "crop_stages",
+      "width": 108,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/cabbage_growing.png",
+      "category": "crop_stages",
+      "width": 74,
+      "height": 97
+    },
+    {
+      "file": "sprites/crop_stages/cabbage_mature.png",
+      "category": "crop_stages",
+      "width": 77,
+      "height": 108
+    },
+    {
+      "file": "sprites/crop_stages/carrot_growing.png",
+      "category": "crop_stages",
+      "width": 69,
+      "height": 101
+    },
+    {
+      "file": "sprites/crop_stages/carrot_mature.png",
+      "category": "crop_stages",
+      "width": 72,
+      "height": 110
+    },
+    {
+      "file": "sprites/crop_stages/cauliflower_growing.png",
+      "category": "crop_stages",
+      "width": 128,
+      "height": 116
+    },
+    {
+      "file": "sprites/crop_stages/cauliflower_mature.png",
+      "category": "crop_stages",
+      "width": 110,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/chili_growing.png",
+      "category": "crop_stages",
+      "width": 72,
+      "height": 97
+    },
+    {
+      "file": "sprites/crop_stages/chili_mature.png",
+      "category": "crop_stages",
+      "width": 75,
+      "height": 107
+    },
+    {
+      "file": "sprites/crop_stages/corn_growing.png",
+      "category": "crop_stages",
+      "width": 76,
+      "height": 103
+    },
+    {
+      "file": "sprites/crop_stages/corn_mature.png",
+      "category": "crop_stages",
+      "width": 81,
+      "height": 111
+    },
+    {
+      "file": "sprites/crop_stages/eggplant_growing.png",
+      "category": "crop_stages",
+      "width": 76,
+      "height": 97
+    },
+    {
+      "file": "sprites/crop_stages/eggplant_mature.png",
+      "category": "crop_stages",
+      "width": 76,
+      "height": 108
+    },
+    {
+      "file": "sprites/crop_stages/garlic_growing.png",
+      "category": "crop_stages",
+      "width": 111,
+      "height": 128
+    },
+    {
+      "file": "sprites/crop_stages/garlic_mature.png",
+      "category": "crop_stages",
+      "width": 96,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/grapes_growing.png",
+      "category": "crop_stages",
+      "width": 71,
+      "height": 98
+    },
+    {
+      "file": "sprites/crop_stages/grapes_mature.png",
+      "category": "crop_stages",
+      "width": 72,
+      "height": 104
+    },
+    {
+      "file": "sprites/crop_stages/leek_growing.png",
+      "category": "crop_stages",
+      "width": 110,
+      "height": 128
+    },
+    {
+      "file": "sprites/crop_stages/leek_mature.png",
+      "category": "crop_stages",
+      "width": 113,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/okra_growing.png",
+      "category": "crop_stages",
+      "width": 127,
+      "height": 113
+    },
+    {
+      "file": "sprites/crop_stages/okra_mature.png",
+      "category": "crop_stages",
+      "width": 121,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/onion_growing.png",
+      "category": "crop_stages",
+      "width": 104,
+      "height": 128
+    },
+    {
+      "file": "sprites/crop_stages/onion_mature.png",
+      "category": "crop_stages",
+      "width": 106,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/potato_growing.png",
+      "category": "crop_stages",
+      "width": 70,
+      "height": 98
+    },
+    {
+      "file": "sprites/crop_stages/potato_mature.png",
+      "category": "crop_stages",
+      "width": 76,
+      "height": 110
+    },
+    {
+      "file": "sprites/crop_stages/radish_growing.png",
+      "category": "crop_stages",
+      "width": 125,
+      "height": 128
+    },
+    {
+      "file": "sprites/crop_stages/radish_mature.png",
+      "category": "crop_stages",
+      "width": 102,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/spinach_growing.png",
+      "category": "crop_stages",
+      "width": 128,
+      "height": 116
+    },
+    {
+      "file": "sprites/crop_stages/spinach_mature.png",
+      "category": "crop_stages",
+      "width": 117,
+      "height": 156
+    },
+    {
+      "file": "sprites/crop_stages/stage1_sprout.png",
+      "category": "crop_stages",
+      "width": 61,
+      "height": 72
+    },
+    {
+      "file": "sprites/crop_stages/stage2_small.png",
+      "category": "crop_stages",
+      "width": 56,
+      "height": 82
+    },
+    {
+      "file": "sprites/crop_stages/strawberry_growing.png",
+      "category": "crop_stages",
+      "width": 72,
+      "height": 96
+    },
+    {
+      "file": "sprites/crop_stages/strawberry_mature.png",
+      "category": "crop_stages",
+      "width": 72,
+      "height": 110
+    },
+    {
+      "file": "sprites/crop_stages/tomato_growing.png",
+      "category": "crop_stages",
+      "width": 78,
+      "height": 101
+    },
+    {
+      "file": "sprites/crop_stages/tomato_mature.png",
+      "category": "crop_stages",
+      "width": 80,
+      "height": 110
+    },
+    {
+      "file": "sprites/crop_stages/watermelon_growing.png",
+      "category": "crop_stages",
+      "width": 79,
+      "height": 99
+    },
+    {
+      "file": "sprites/crop_stages/watermelon_mature.png",
+      "category": "crop_stages",
+      "width": 82,
+      "height": 111
+    },
+    {
+      "file": "sprites/crops/bell_red.png",
+      "category": "crops",
+      "width": 99,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/bell_yellow.png",
+      "category": "crops",
+      "width": 97,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/broccoli.png",
+      "category": "crops",
+      "width": 110,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/cabbage.png",
+      "category": "crops",
+      "width": 73,
+      "height": 70
+    },
+    {
+      "file": "sprites/crops/carrot.png",
+      "category": "crops",
+      "width": 56,
+      "height": 75
+    },
+    {
+      "file": "sprites/crops/cauliflower.png",
+      "category": "crops",
+      "width": 112,
+      "height": 101
+    },
+    {
+      "file": "sprites/crops/chili.png",
+      "category": "crops",
+      "width": 60,
+      "height": 69
+    },
+    {
+      "file": "sprites/crops/corn.png",
+      "category": "crops",
+      "width": 47,
+      "height": 71
+    },
+    {
+      "file": "sprites/crops/eggplant.png",
+      "category": "crops",
+      "width": 57,
+      "height": 69
+    },
+    {
+      "file": "sprites/crops/garlic.png",
+      "category": "crops",
+      "width": 99,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/grapes.png",
+      "category": "crops",
+      "width": 52,
+      "height": 72
+    },
+    {
+      "file": "sprites/crops/leek.png",
+      "category": "crops",
+      "width": 97,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/okra.png",
+      "category": "crops",
+      "width": 112,
+      "height": 105
+    },
+    {
+      "file": "sprites/crops/onion.png",
+      "category": "crops",
+      "width": 93,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/potato.png",
+      "category": "crops",
+      "width": 58,
+      "height": 65
+    },
+    {
+      "file": "sprites/crops/radish.png",
+      "category": "crops",
+      "width": 100,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_bell_red.png",
+      "category": "crops",
+      "width": 103,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_bell_yellow.png",
+      "category": "crops",
+      "width": 101,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_broccoli.png",
+      "category": "crops",
+      "width": 104,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_cabbage.png",
+      "category": "crops",
+      "width": 65,
+      "height": 70
+    },
+    {
+      "file": "sprites/crops/seed_carrot.png",
+      "category": "crops",
+      "width": 64,
+      "height": 70
+    },
+    {
+      "file": "sprites/crops/seed_cauliflower.png",
+      "category": "crops",
+      "width": 102,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_chili.png",
+      "category": "crops",
+      "width": 64,
+      "height": 69
+    },
+    {
+      "file": "sprites/crops/seed_corn.png",
+      "category": "crops",
+      "width": 64,
+      "height": 70
+    },
+    {
+      "file": "sprites/crops/seed_eggplant.png",
+      "category": "crops",
+      "width": 64,
+      "height": 69
+    },
+    {
+      "file": "sprites/crops/seed_garlic.png",
+      "category": "crops",
+      "width": 102,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_grapes.png",
+      "category": "crops",
+      "width": 65,
+      "height": 69
+    },
+    {
+      "file": "sprites/crops/seed_leek.png",
+      "category": "crops",
+      "width": 102,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_okra.png",
+      "category": "crops",
+      "width": 101,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_onion.png",
+      "category": "crops",
+      "width": 104,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_potato.png",
+      "category": "crops",
+      "width": 65,
+      "height": 70
+    },
+    {
+      "file": "sprites/crops/seed_radish.png",
+      "category": "crops",
+      "width": 101,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_spinach.png",
+      "category": "crops",
+      "width": 103,
+      "height": 112
+    },
+    {
+      "file": "sprites/crops/seed_strawberry.png",
+      "category": "crops",
+      "width": 65,
+      "height": 69
+    },
+    {
+      "file": "sprites/crops/seed_tomato.png",
+      "category": "crops",
+      "width": 65,
+      "height": 70
+    },
+    {
+      "file": "sprites/crops/seed_watermelon.png",
+      "category": "crops",
+      "width": 64,
+      "height": 69
+    },
+    {
+      "file": "sprites/crops/spinach.png",
+      "category": "crops",
+      "width": 112,
+      "height": 108
+    },
+    {
+      "file": "sprites/crops/strawberry.png",
+      "category": "crops",
+      "width": 57,
+      "height": 72
+    },
+    {
+      "file": "sprites/crops/tomato.png",
+      "category": "crops",
+      "width": 63,
+      "height": 68
+    },
+    {
+      "file": "sprites/crops/watermelon.png",
+      "category": "crops",
+      "width": 71,
+      "height": 72
+    },
+    {
+      "file": "sprites/decorations/barrel.png",
+      "category": "decorations",
+      "width": 60,
+      "height": 81
+    },
+    {
+      "file": "sprites/decorations/bench_wood.png",
+      "category": "decorations",
+      "width": 110,
+      "height": 75
+    },
+    {
+      "file": "sprites/decorations/birdhouse.png",
+      "category": "decorations",
+      "width": 71,
+      "height": 112
+    },
+    {
+      "file": "sprites/decorations/bush_berry.png",
+      "category": "decorations",
+      "width": 78,
+      "height": 81
+    },
+    {
+      "file": "sprites/decorations/bush_flower.png",
+      "category": "decorations",
+      "width": 67,
+      "height": 74
+    },
+    {
+      "file": "sprites/decorations/bush_green.png",
+      "category": "decorations",
+      "width": 80,
+      "height": 63
+    },
+    {
+      "file": "sprites/decorations/chicken_bowls.png",
+      "category": "decorations",
+      "width": 104,
+      "height": 74
+    },
+    {
+      "file": "sprites/decorations/crate.png",
+      "category": "decorations",
+      "width": 65,
+      "height": 77
+    },
+    {
+      "file": "sprites/decorations/egg_basket.png",
+      "category": "decorations",
+      "width": 92,
+      "height": 85
+    },
+    {
+      "file": "sprites/decorations/egg_basket_full.png",
+      "category": "decorations",
+      "width": 77,
+      "height": 79
+    },
+    {
+      "file": "sprites/decorations/feed_bucket.png",
+      "category": "decorations",
+      "width": 79,
+      "height": 83
+    },
+    {
+      "file": "sprites/decorations/feed_sack_cow.png",
+      "category": "decorations",
+      "width": 86,
+      "height": 103
+    },
+    {
+      "file": "sprites/decorations/flower_arch.png",
+      "category": "decorations",
+      "width": 133,
+      "height": 137
+    },
+    {
+      "file": "sprites/decorations/flower_blue.png",
+      "category": "decorations",
+      "width": 52,
+      "height": 75
+    },
+    {
+      "file": "sprites/decorations/flower_purple.png",
+      "category": "decorations",
+      "width": 53,
+      "height": 75
+    },
+    {
+      "file": "sprites/decorations/flower_red.png",
+      "category": "decorations",
+      "width": 50,
+      "height": 71
+    },
+    {
+      "file": "sprites/decorations/flower_yellow.png",
+      "category": "decorations",
+      "width": 53,
+      "height": 75
+    },
+    {
+      "file": "sprites/decorations/harvest_basket.png",
+      "category": "decorations",
+      "width": 63,
+      "height": 58
+    },
+    {
+      "file": "sprites/decorations/hay_bale_double.png",
+      "category": "decorations",
+      "width": 92,
+      "height": 90
+    },
+    {
+      "file": "sprites/decorations/hay_bale_roll.png",
+      "category": "decorations",
+      "width": 87,
+      "height": 80
+    },
+    {
+      "file": "sprites/decorations/hay_bale_round.png",
+      "category": "decorations",
+      "width": 92,
+      "height": 92
+    },
+    {
+      "file": "sprites/decorations/haystack.png",
+      "category": "decorations",
+      "width": 125,
+      "height": 103
+    },
+    {
+      "file": "sprites/decorations/lamp_post.png",
+      "category": "decorations",
+      "width": 68,
+      "height": 106
+    },
+    {
+      "file": "sprites/decorations/log.png",
+      "category": "decorations",
+      "width": 82,
+      "height": 43
+    },
+    {
+      "file": "sprites/decorations/mailbox.png",
+      "category": "decorations",
+      "width": 55,
+      "height": 79
+    },
+    {
+      "file": "sprites/decorations/milk_can.png",
+      "category": "decorations",
+      "width": 70,
+      "height": 106
+    },
+    {
+      "file": "sprites/decorations/mushrooms.png",
+      "category": "decorations",
+      "width": 64,
+      "height": 94
+    },
+    {
+      "file": "sprites/decorations/planter_flower.png",
+      "category": "decorations",
+      "width": 127,
+      "height": 93
+    },
+    {
+      "file": "sprites/decorations/planter_sun.png",
+      "category": "decorations",
+      "width": 160,
+      "height": 68
+    },
+    {
+      "file": "sprites/decorations/pumpkin_big.png",
+      "category": "decorations",
+      "width": 128,
+      "height": 119
+    },
+    {
+      "file": "sprites/decorations/pumpkins.png",
+      "category": "decorations",
+      "width": 144,
+      "height": 102
+    },
+    {
+      "file": "sprites/decorations/rock_big.png",
+      "category": "decorations",
+      "width": 78,
+      "height": 56
+    },
+    {
+      "file": "sprites/decorations/rock_small.png",
+      "category": "decorations",
+      "width": 54,
+      "height": 46
+    },
+    {
+      "file": "sprites/decorations/signpost.png",
+      "category": "decorations",
+      "width": 87,
+      "height": 106
+    },
+    {
+      "file": "sprites/decorations/stump.png",
+      "category": "decorations",
+      "width": 59,
+      "height": 55
+    },
+    {
+      "file": "sprites/decorations/sunflower.png",
+      "category": "decorations",
+      "width": 52,
+      "height": 96
+    },
+    {
+      "file": "sprites/decorations/trough_feed.png",
+      "category": "decorations",
+      "width": 135,
+      "height": 88
+    },
+    {
+      "file": "sprites/decorations/trough_hay.png",
+      "category": "decorations",
+      "width": 171,
+      "height": 76
+    },
+    {
+      "file": "sprites/decorations/trough_water.png",
+      "category": "decorations",
+      "width": 136,
+      "height": 76
+    },
+    {
+      "file": "sprites/decorations/veggie_trellis.png",
+      "category": "decorations",
+      "width": 125,
+      "height": 168
+    },
+    {
+      "file": "sprites/decorations/veggie_vine.png",
+      "category": "decorations",
+      "width": 121,
+      "height": 144
+    },
+    {
+      "file": "sprites/decorations/wagon.png",
+      "category": "decorations",
+      "width": 139,
+      "height": 101
+    },
+    {
+      "file": "sprites/decorations/well_flowers.png",
+      "category": "decorations",
+      "width": 139,
+      "height": 181
+    },
+    {
+      "file": "sprites/fences/fence_cow_long.png",
+      "category": "fences",
+      "width": 471,
+      "height": 76
+    },
+    {
+      "file": "sprites/fences/fence_gate.png",
+      "category": "fences",
+      "width": 160,
+      "height": 61
+    },
+    {
+      "file": "sprites/fences/fence_gate_wood.png",
+      "category": "fences",
+      "width": 104,
+      "height": 78
+    },
+    {
+      "file": "sprites/fences/fence_short.png",
+      "category": "fences",
+      "width": 160,
+      "height": 61
+    },
+    {
+      "file": "sprites/fences/fence_wood.png",
+      "category": "fences",
+      "width": 160,
+      "height": 56
+    },
+    {
+      "file": "sprites/fences/stone_wall.png",
+      "category": "fences",
+      "width": 160,
+      "height": 62
+    },
+    {
+      "file": "sprites/soil/soil_dry.png",
+      "category": "soil",
+      "width": 128,
+      "height": 123
+    },
+    {
+      "file": "sprites/soil/soil_empty.png",
+      "category": "soil",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "sprites/soil/soil_wet.png",
+      "category": "soil",
+      "width": 128,
+      "height": 123
+    },
+    {
+      "file": "sprites/terrain/dirt_patch.png",
+      "category": "terrain",
+      "width": 126,
+      "height": 128
+    },
+    {
+      "file": "sprites/terrain/grass_bush.png",
+      "category": "terrain",
+      "width": 128,
+      "height": 123
+    },
+    {
+      "file": "sprites/terrain/grass_clean.png",
+      "category": "terrain",
+      "width": 128,
+      "height": 128
+    },
+    {
+      "file": "sprites/terrain/grass_flower_1.png",
+      "category": "terrain",
+      "width": 128,
+      "height": 124
+    },
+    {
+      "file": "sprites/terrain/grass_flower_2.png",
+      "category": "terrain",
+      "width": 125,
+      "height": 128
+    },
+    {
+      "file": "sprites/terrain/grass_flower_3.png",
+      "category": "terrain",
+      "width": 127,
+      "height": 128
+    },
+    {
+      "file": "sprites/terrain/path_cobble.png",
+      "category": "terrain",
+      "width": 76,
+      "height": 98
+    },
+    {
+      "file": "sprites/terrain/path_sandstone.png",
+      "category": "terrain",
+      "width": 73,
+      "height": 98
+    },
+    {
+      "file": "sprites/terrain/path_wood.png",
+      "category": "terrain",
+      "width": 85,
+      "height": 91
+    },
+    {
+      "file": "sprites/terrain/plaza_circle.png",
+      "category": "terrain",
+      "width": 156,
+      "height": 108
+    },
+    {
+      "file": "sprites/tools/hand_icon.png",
+      "category": "tools",
+      "width": 78,
+      "height": 68
+    },
+    {
+      "file": "sprites/tools/hoe.png",
+      "category": "tools",
+      "width": 62,
+      "height": 61
+    },
+    {
+      "file": "sprites/tools/hoe_icon.png",
+      "category": "tools",
+      "width": 84,
+      "height": 68
+    },
+    {
+      "file": "sprites/tools/seed_icon.png",
+      "category": "tools",
+      "width": 81,
+      "height": 68
+    },
+    {
+      "file": "sprites/tools/water_icon.png",
+      "category": "tools",
+      "width": 81,
+      "height": 68
+    },
+    {
+      "file": "sprites/tools/watering_can.png",
+      "category": "tools",
+      "width": 92,
+      "height": 57
+    },
+    {
+      "file": "sprites/trees/tree_apple.png",
+      "category": "trees",
+      "width": 124,
+      "height": 180
+    },
+    {
+      "file": "sprites/trees/tree_autumn.png",
+      "category": "trees",
+      "width": 116,
+      "height": 165
+    },
+    {
+      "file": "sprites/trees/tree_cherry.png",
+      "category": "trees",
+      "width": 159,
+      "height": 219
+    },
+    {
+      "file": "sprites/trees/tree_green.png",
+      "category": "trees",
+      "width": 168,
+      "height": 220
+    },
+    {
+      "file": "sprites/trees/tree_orange.png",
+      "category": "trees",
+      "width": 129,
+      "height": 176
+    },
+    {
+      "file": "sprites/trees/tree_pine.png",
+      "category": "trees",
+      "width": 117,
+      "height": 220
+    },
+    {
+      "file": "sprites/ui/avatar_farmer.png",
+      "category": "ui",
+      "width": 101,
+      "height": 117
+    },
+    {
+      "file": "sprites/ui/btn_ff.png",
+      "category": "ui",
+      "width": 62,
+      "height": 64
+    },
+    {
+      "file": "sprites/ui/btn_pause.png",
+      "category": "ui",
+      "width": 65,
+      "height": 65
+    },
+    {
+      "file": "sprites/ui/btn_play.png",
+      "category": "ui",
+      "width": 72,
+      "height": 71
+    },
+    {
+      "file": "sprites/ui/chest.png",
+      "category": "ui",
+      "width": 92,
+      "height": 75
+    },
+    {
+      "file": "sprites/ui/coin.png",
+      "category": "ui",
+      "width": 53,
+      "height": 53
+    },
+    {
+      "file": "sprites/ui/egg.png",
+      "category": "ui",
+      "width": 41,
+      "height": 47
+    },
+    {
+      "file": "sprites/ui/feed_chicken.png",
+      "category": "ui",
+      "width": 96,
+      "height": 93
+    },
+    {
+      "file": "sprites/ui/feed_cow.png",
+      "category": "ui",
+      "width": 94,
+      "height": 93
+    },
+    {
+      "file": "sprites/ui/feed_grass.png",
+      "category": "ui",
+      "width": 58,
+      "height": 51
+    },
+    {
+      "file": "sprites/ui/feed_hay.png",
+      "category": "ui",
+      "width": 87,
+      "height": 80
+    },
+    {
+      "file": "sprites/ui/feed_wheat.png",
+      "category": "ui",
+      "width": 80,
+      "height": 89
+    },
+    {
+      "file": "sprites/ui/gem.png",
+      "category": "ui",
+      "width": 62,
+      "height": 57
+    },
+    {
+      "file": "sprites/ui/icon_backpack.png",
+      "category": "ui",
+      "width": 66,
+      "height": 66
+    },
+    {
+      "file": "sprites/ui/icon_chest.png",
+      "category": "ui",
+      "width": 86,
+      "height": 82
+    },
+    {
+      "file": "sprites/ui/icon_exclamation.png",
+      "category": "ui",
+      "width": 42,
+      "height": 48
+    },
+    {
+      "file": "sprites/ui/icon_gift.png",
+      "category": "ui",
+      "width": 60,
+      "height": 66
+    },
+    {
+      "file": "sprites/ui/icon_map.png",
+      "category": "ui",
+      "width": 66,
+      "height": 64
+    },
+    {
+      "file": "sprites/ui/icon_market.png",
+      "category": "ui",
+      "width": 79,
+      "height": 80
+    },
+    {
+      "file": "sprites/ui/icon_sell_btn.png",
+      "category": "ui",
+      "width": 98,
+      "height": 100
+    },
+    {
+      "file": "sprites/ui/icon_settings.png",
+      "category": "ui",
+      "width": 78,
+      "height": 80
+    },
+    {
+      "file": "sprites/ui/icon_settings_btn.png",
+      "category": "ui",
+      "width": 105,
+      "height": 99
+    },
+    {
+      "file": "sprites/ui/icon_shop.png",
+      "category": "ui",
+      "width": 68,
+      "height": 65
+    },
+    {
+      "file": "sprites/ui/icon_star.png",
+      "category": "ui",
+      "width": 58,
+      "height": 64
+    },
+    {
+      "file": "sprites/ui/icon_trophy.png",
+      "category": "ui",
+      "width": 60,
+      "height": 65
+    },
+    {
+      "file": "sprites/ui/icon_upgrade.png",
+      "category": "ui",
+      "width": 112,
+      "height": 95
+    },
+    {
+      "file": "sprites/ui/icon_worker_btn.png",
+      "category": "ui",
+      "width": 112,
+      "height": 97
+    },
+    {
+      "file": "sprites/ui/jar_berry.png",
+      "category": "ui",
+      "width": 45,
+      "height": 53
+    },
+    {
+      "file": "sprites/ui/jar_honey.png",
+      "category": "ui",
+      "width": 45,
+      "height": 50
+    },
+    {
+      "file": "sprites/ui/milk.png",
+      "category": "ui",
+      "width": 48,
+      "height": 96
+    },
+    {
+      "file": "sprites/ui/money_bag.png",
+      "category": "ui",
+      "width": 71,
+      "height": 83
+    },
+    {
+      "file": "sprites/ui/order_board.png",
+      "category": "ui",
+      "width": 128,
+      "height": 107
+    },
+    {
+      "file": "sprites/ui/wool.png",
+      "category": "ui",
+      "width": 96,
+      "height": 89
+    },
+    {
+      "file": "sprites/water/pond_deck.png",
+      "category": "water",
+      "width": 177,
+      "height": 92
+    },
+    {
+      "file": "sprites/water/pond_large.png",
+      "category": "water",
+      "width": 217,
+      "height": 120
+    },
+    {
+      "file": "sprites/water/pond_small.png",
+      "category": "water",
+      "width": 174,
+      "height": 117
+    },
+    {
+      "file": "sprites/workers/worker_blue_carry.png",
+      "category": "workers",
+      "width": 66,
+      "height": 129
+    },
+    {
+      "file": "sprites/workers/worker_blue_idle.png",
+      "category": "workers",
+      "width": 69,
+      "height": 128
+    },
+    {
+      "file": "sprites/workers/worker_blue_walk.png",
+      "category": "workers",
+      "width": 75,
+      "height": 127
+    },
+    {
+      "file": "sprites/workers/worker_girl_carry.png",
+      "category": "workers",
+      "width": 89,
+      "height": 115
+    },
+    {
+      "file": "sprites/workers/worker_girl_harvest.png",
+      "category": "workers",
+      "width": 87,
+      "height": 114
+    },
+    {
+      "file": "sprites/workers/worker_girl_idle.png",
+      "category": "workers",
+      "width": 82,
+      "height": 119
+    },
+    {
+      "file": "sprites/workers/worker_girl_walk_1.png",
+      "category": "workers",
+      "width": 77,
+      "height": 117
+    },
+    {
+      "file": "sprites/workers/worker_girl_walk_2.png",
+      "category": "workers",
+      "width": 75,
+      "height": 113
+    },
+    {
+      "file": "sprites/workers/worker_girl_water.png",
+      "category": "workers",
+      "width": 90,
+      "height": 118
+    },
+    {
+      "file": "sprites/workers/worker_green_front.png",
+      "category": "workers",
+      "width": 65,
+      "height": 111
+    },
+    {
+      "file": "sprites/workers/worker_green_idle.png",
+      "category": "workers",
+      "width": 77,
+      "height": 127
+    },
+    {
+      "file": "sprites/workers/worker_green_walk.png",
+      "category": "workers",
+      "width": 88,
+      "height": 127
+    },
+    {
+      "file": "sprites/workers/worker_straw_walk_1.png",
+      "category": "workers",
+      "width": 83,
+      "height": 127
+    },
+    {
+      "file": "sprites/workers/worker_straw_walk_2.png",
+      "category": "workers",
+      "width": 78,
+      "height": 126
+    },
+    {
+      "file": "sprites/workers/worker_wheelbarrow.png",
+      "category": "workers",
+      "width": 88,
+      "height": 130
+    }
+  ]
+}
